@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "NASA Plant Growth Study",
+    "content": "NASA researchers studied how plants grow in microgravity environments aboard the International Space Station."
+  },
+  {
+    "id": 2,
+    "title": "Astronaut Bone Density Research",
+    "content": "Long-duration spaceflight can reduce astronaut bone density, requiring exercise and nutrition countermeasures."
+  },
+  {
+    "id": 3,
+    "title": "Space Radiation Effects",
+    "content": "Cosmic radiation can affect human cells and DNA during deep space missions."
+  },
+  {
+    "id": 4,
+    "title": "Microgravity and Human Health",
+    "content": "Microgravity impacts muscle mass, cardiovascular function, and human balance systems."
+  },
+  {
+    "id": 5,
+    "title": "AI in Healthcare",
+    "content": "Artificial intelligence is used to detect diseases, analyze medical images, and support clinical decision making."
+  }
+]
